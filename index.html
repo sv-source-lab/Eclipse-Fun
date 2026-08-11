@@ -255,7 +255,7 @@
   }
 
   /* ---------- scene 4: thumb trick ---------- */
-  .thumbworld { position: relative; width: min(92vw, 560px); height: min(46vh, 340px); border-radius: 26px; overflow: hidden;
+  .thumbworld { position: relative; width: min(92vw, 560px, 76vh); aspect-ratio: 8 / 5; border-radius: 26px; overflow: hidden;
     background: linear-gradient(var(--sky-hi) 55%, #a5e39b 55%); box-shadow: 0 10px 24px rgba(35,49,95,.18); }
   .thumbworld .minisun { position: absolute; left: 50%; top: 26%; transform: translate(-50%,-50%); width: 26%; }
   .thumbworld .house { position: absolute; left: 12%; bottom: 8%; width: 17%; }
@@ -342,6 +342,10 @@
   }
   @keyframes fall {
     to { transform: translateY(110vh) rotate(720deg); }
+  }
+
+  @media (max-width: 560px) {
+    .scene { padding-top: 52px; }
   }
 
   @media (prefers-reduced-motion: reduce) {
