@@ -509,17 +509,24 @@
         <p class="qfeed" id="qfeed"></p>
       </div>
       <div class="finale" id="finale">
-        <svg class="medal" viewBox="0 0 200 200" aria-hidden="true">
-          <path d="M78 10 L100 52 L122 10 Z" fill="#ff5a5f"/>
-          <path d="M58 14 L88 56 L68 66 Z" fill="#3b6ccf"/>
-          <path d="M142 14 L112 56 L132 66 Z" fill="#3b6ccf"/>
-          <circle cx="100" cy="118" r="64" fill="#f3c33c" stroke="#e08a2e" stroke-width="7"/>
-          <circle cx="100" cy="118" r="46" fill="#ffd23f"/>
-          <circle cx="100" cy="112" r="26" fill="#1a1c3a"/>
-          <circle cx="100" cy="112" r="26" fill="none" stroke="#fff" stroke-width="3" opacity=".85"/>
-          <path d="M84 148 Q100 158 116 148" stroke="#5a3200" stroke-width="5" fill="none" stroke-linecap="round"/>
-          <circle cx="86" cy="134" r="4" fill="#5a3200"/>
-          <circle cx="114" cy="134" r="4" fill="#5a3200"/>
+        <svg class="medal" viewBox="0 0 200 210" aria-hidden="true">
+          <!-- ribbon straps -->
+          <polygon points="62,0 96,0 112,72 82,86" fill="#ff5a5f" stroke="#c93a3f" stroke-width="5" stroke-linejoin="round"/>
+          <polygon points="104,0 138,0 118,86 88,72" fill="#4fa3e8" stroke="#3b6ccf" stroke-width="5" stroke-linejoin="round"/>
+          <!-- gold medal -->
+          <circle cx="100" cy="140" r="62" fill="#f3c33c" stroke="#e08a2e" stroke-width="7"/>
+          <circle cx="100" cy="140" r="47" fill="#ffd23f" stroke="#e08a2e" stroke-width="3"/>
+          <!-- smiling eclipse: dark moon with corona ring -->
+          <circle cx="100" cy="140" r="36" fill="none" stroke="#fff" stroke-width="7" opacity=".55"/>
+          <circle cx="100" cy="140" r="30" fill="#1a1c3a" stroke="#fff" stroke-width="3.5"/>
+          <circle cx="90" cy="134" r="4.5" fill="#fff"/>
+          <circle cx="110" cy="134" r="4.5" fill="#fff"/>
+          <circle cx="91.5" cy="132.5" r="1.5" fill="#1a1c3a"/>
+          <circle cx="111.5" cy="132.5" r="1.5" fill="#1a1c3a"/>
+          <path d="M88 149 Q100 159 112 149" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+          <!-- sparkles on the gold -->
+          <path d="M52 116 l4 8 l8 4 l-8 4 l-4 8 l-4 -8 l-8 -4 l8 -4 Z" fill="#fff" opacity=".8"/>
+          <path d="M146 158 l3 6 l6 3 l-6 3 l-3 6 l-3 -6 l-6 -3 l6 -3 Z" fill="#fff" opacity=".7"/>
         </svg>
         <p class="story" data-i18n="doneText"></p>
         <button class="bigbtn" id="againbtn" data-i18n="again"></button>
